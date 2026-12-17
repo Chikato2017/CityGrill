@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>City Grills Restaurant — Abuja | Open-Flame Dining &amp; Garden Lounge</title>
+    <meta
+      name="description"
+      content="City Grills Restaurant at Central Park, Wuse, Abuja. Explore our online grill and mezze menu, reserve a table for outdoor or private dining, and read guest reviews."
+    />
+    <meta property="og:title" content="City Grills Restaurant — Central Park, Wuse, Abuja" />
+    <meta
+      property="og:description"
+      content="Where Every Bite Tells A Story. All you can eat, outdoor garden seating, and private dining in Abuja."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Top Navigation Header (3-Zone Contract + Mobile Hamburger) -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark">City Grills</a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#experience" class="nav-link">Spaces</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#visit" class="nav-link">Hours &amp; Location</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#reservations" class="btn btn-primary header-cta">Reserve Table</a>
+          <button
+            type="button"
+            class="hamburger-btn"
+            id="hamburger-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Hamburger Drawer -->
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <nav class="mobile-nav-links" aria-label="Mobile navigation">
+          <a href="#menu" class="mobile-nav-link">Menu</a>
+          <a href="#experience" class="mobile-nav-link">Dining Spaces</a>
+          <a href="#reviews" class="mobile-nav-link">Guest Reviews</a>
+          <a href="#visit" class="mobile-nav-link">Hours &amp; Location</a>
+          <a href="#reservations" class="btn btn-primary mobile-nav-cta">Reserve a Table</a>
+          <a href="tel:+2348139468118" class="mobile-nav-phone">Call 0813 946 8118</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">
+              Central Park, Wuse, Abuja
+              <span aria-hidden="true">&middot;</span>
+              Where Every Bite Tells A Story
+            </p>
+            <h1 class="hero-title">Flame-grilled feasts under Abuja&rsquo;s open sky.</h1>
+            <p class="hero-subtitle">
+              From charcoal-seared kebabs and crispy flatbreads to fresh garden salads, warm pita, and
+              all-you-can-eat spreads &mdash; gather with family and friends at 70 Kur Mohammed Ave.
+            </p>
+            <div class="hero-actions">
+              <a href="#reservations" class="btn btn-primary btn-lg">Book a Table</a>
+              <a href="#menu" class="btn btn-ghost btn-lg">Explore Online Menu</a>
+            </div>
+            <p class="hero-services">
+              All you can eat
+              <span aria-hidden="true">&middot;</span>
+              Outdoor seating
+              <span aria-hidden="true">&middot;</span>
+              Private dining room
+            </p>
+          </div>
+
+          <div class="hero-media">
+            <figure class="hero-photo-frame">
+              <img
+                src="images/unnamed__7__b8809106.webp"
+                alt="City Grills Restaurant long wooden platter loaded with charcoal-grilled kebabs, chicken skewers, sizzling skillet dishes, and chilled cocktails"
+                class="hero-img"
+                loading="eager"
+              />
+              <figcaption class="hero-caption">
+                Signature Mixed Grill Board &middot; Served fresh off the charcoal pit
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- 4-Column Practical Info Strip -->
+        <div class="container">
+          <div class="info-strip" aria-label="Restaurant quick details">
+            <div class="info-cell">
+              <span class="info-label">Service Options</span>
+              <span class="info-value">All you can eat &middot; Outdoor &middot; Private room</span>
+            </div>
+            <div class="info-cell">
+              <span class="info-label">Today&rsquo;s Hours</span>
+              <span class="info-value tabular-nums" id="hero-hours-value">12:00 PM &ndash; 11:00 PM</span>
+            </div>
+            <div class="info-cell">
+              <span class="info-label">Address</span>
+              <span class="info-value">Central Park, 70 Kur Mohammed Ave, Wuse</span>
+            </div>
+            <div class="info-cell">
+              <span class="info-label">Direct Line</span>
+              <a href="tel:+2348139468118" class="info-value info-phone tabular-nums">0813 946 8118</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Online Menu Section -->
+      <section class="section" id="menu">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="section-kicker">Online Menu</p>
+              <h2 class="section-title">Fresh from the grill, kitchen &amp; bar</h2>
+              <p class="section-lead">
+                Browse our signature platters, salads, soups, and garden dishes. Prices are in Nigerian Naira
+                (&#8358;) and exclude 7.5% VAT &amp; 5% Entertainment Tax.
+              </p>
+            </div>
+
+            <div class="menu-search-wrap">
+              <label for="menu-search" class="sr-only">Search dishes</label>
+              <input
+                type="search"
+                id="menu-search"
+                class="input-control"
+                placeholder="Search grills, salads, soups..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <div class="menu-controls">
+            <div class="filter-tabs" role="tablist" aria-label="Menu categories" id="menu-tabs">
+              <button type="button" class="filter-tab is-active" data-category="all" role="tab" aria-selected="true">
+                All Dishes
+              </button>
+              <button type="button" class="filter-tab" data-category="grills" role="tab" aria-selected="false">
+                Signature Grills
+              </button>
+              <button type="button" class="filter-tab" data-category="mains" role="tab" aria-selected="false">
+                Mains &amp; Rice
+              </button>
+              <button type="button" class="filter-tab" data-category="salads" role="tab" aria-selected="false">
+                Salads
+              </button>
+              <button type="button" class="filter-tab" data-category="soups" role="tab" aria-selected="false">
+                Soups &amp; Breads
+              </button>
+              <button type="button" class="filter-tab" data-category="drinks" role="tab" aria-selected="false">
+                Drinks &amp; Sides
+              </button>
+            </div>
+
+            <button type="button" class="tray-toggle-btn" id="tray-toggle-btn" aria-expanded="false">
+              <span>Table Pre-Order List</span>
+              <span class="tray-count tabular-nums" id="tray-count">0</span>
+            </button>
+          </div>
+
+          <!-- Dish Grid populated by script.js -->
+          <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+          <div class="empty-state" id="menu-empty" hidden>
+            <p>No dishes match your search. Clear the search box or switch categories to view the full menu.</p>
+            <button type="button" class="btn btn-secondary" id="reset-menu-btn">Show All Dishes</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dining Spaces & Atmosphere Section -->
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Atmosphere &amp; Service</p>
+            <h2 class="section-title">Designed for long Abuja evenings</h2>
+            <p class="section-lead">
+              Choose breezy garden seating under our thatched timber pavilion, reserve the private dining room for
+              celebrations, or enjoy our generous all-you-can-eat grill spreads.
+            </p>
+          </div>
+
+          <div class="spaces-grid">
+            <article class="space-card space-card-wide">
+              <div class="space-media">
+                <img
+                  src="images/unnamed__5__32013254.jpg"
+                  alt="City Grills Restaurant spacious thatched open-air dining pavilion overlooking lush Central Park greenery"
+                  class="space-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="space-body">
+                <p class="space-meta">01 &middot; Outdoor Seating</p>
+                <h3 class="space-title">The Thatched Garden Pavilion</h3>
+                <p class="space-desc">
+                  High timber rafters, warm pendant lanterns, and open views onto Central Park&rsquo;s greenery. Ideal
+                  for relaxed weekend lunches, sunset drinks, and unhurried dinners with friends.
+                </p>
+                <a href="#reservations" class="text-action" data-seating-pref="Outdoor Garden Seating">
+                  Request outdoor seating &rarr;
+                </a>
+              </div>
+            </article>
+
+            <article class="space-card">
+              <div class="space-media">
+                <img
+                  src="images/unnamed__9__7790150e.webp"
+                  alt="All you can eat evening grill feast with mixed kebabs, crispy fries, grilled vegetables, rice skillets, and tropical cocktails"
+                  class="space-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="space-body">
+                <p class="space-meta">02 &middot; All You Can Eat</p>
+                <h3 class="space-title">Endless Charcoal &amp; Mezze Spreads</h3>
+                <p class="space-desc">
+                  Arrive hungry for unlimited rounds of flame-grilled skewers, marinated chicken, warm pita baskets,
+                  herbed dips, and seasoned sides.
+                </p>
+                <a href="#reservations" class="text-action" data-seating-pref="All-You-Can-Eat Section">
+                  Book all-you-can-eat table &rarr;
+                </a>
+              </div>
+            </article>
+
+            <article class="space-card">
+              <div class="space-media">
+                <img
+                  src="images/unnamed__5__bf57e892.webp"
+                  alt="Group dining table at City Grills set with warm pita bread baskets, crisp fries, fresh juices, and mezze"
+                  class="space-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="space-body">
+                <p class="space-meta">03 &middot; Private Dining Room</p>
+                <h3 class="space-title">Private Gatherings &amp; Celebrations</h3>
+                <p class="space-desc">
+                  Host birthdays, corporate dinners, or family milestones in our dedicated private dining room with
+                  custom platter pacing and attentive table service.
+                </p>
+                <a href="#reservations" class="text-action" data-seating-pref="Private Dining Room">
+                  Inquire for private room &rarr;
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Gallery Strip -->
+          <div class="gallery-strip" aria-label="Dish and dining photo gallery">
+            <button
+              type="button"
+              class="gallery-thumb"
+              data-lightbox-src="/assets/aistudio/unnamed__1__41e10672.webp"
+              data-lightbox-caption="Charcoal-grilled chicken wings on spiced flatbread with sweet corn and roasted peppers"
+            >
+              <img
+                src="images/unnamed__1__41e10672.webp"
+                alt="Grilled chicken wings on flatbread with roasted corn and bell peppers"
+                loading="lazy"
+              />
+            </button>
+            <button
+              type="button"
+              class="gallery-thumb"
+              data-lightbox-src="/assets/aistudio/unnamed__10__6bd97d15.webp"
+              data-lightbox-caption="Al fresco garden table with spiced pasta, cast-iron fried rice, and crisp salads"
+            >
+              <img
+                src="images/unnamed__10__6bd97d15.webp"
+                alt="Garden dining table with pasta and skillet fried rice"
+                loading="lazy"
+              />
+            </button>
+            <button
+              type="button"
+              class="gallery-thumb"
+              data-lightbox-src="images/unnamed__4__a585f122.webp"
+              data-lightbox-caption="Sizzling skillet fried rice with crispy chicken strips, mushroom sauce, and dips"
+            >
+              <img
+                src="images/unnamed__4__a585f122.webp"
+                alt="Skillet fried rice with crispy chicken and mushroom gravy"
+                loading="lazy"
+              />
+            </button>
+            <button
+              type="button"
+              class="gallery-thumb"
+              data-lightbox-src="images/unnamed__8__abe9fbdc.webp"
+              data-lightbox-caption="Wok-tossed chicken stir-fry noodles with fresh watermelon juice"
+            >
+              <img
+                src="images/unnamed__8__abe9fbdc.webp"
+                alt="Chicken stir-fry noodles and chilled watermelon juice"
+                loading="lazy"
+              />
+            </button>
+            <button
+              type="button"
+              class="gallery-thumb"
+              data-lightbox-src="/assets/aistudio/unnamed__6__75c537fc.webp"
+              data-lightbox-caption="City Grills Restaurant printed Salads & Soups menu"
+            >
+              <img
+                src="images/unnamed__6__75c537fc.webp"
+                alt="Printed menu of City Grills Restaurant showing salads and soups"
+                loading="lazy"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table Reservation Section -->
+      <section class="section" id="reservations">
+        <div class="container reservation-layout">
+          <div class="reservation-intro">
+            <p class="section-kicker">Table Reservations</p>
+            <h2 class="section-title">Reserve your table at Central Park</h2>
+            <p class="section-lead">
+              Select your preferred date, party size, and seating area. Available time slots automatically match our
+              daily kitchen hours.
+            </p>
+
+            <div class="reservation-highlights">
+              <div class="highlight-item">
+                <h3 class="highlight-title">Instant Confirmation</h3>
+                <p class="highlight-copy">
+                  Receive an immediate booking code and manage or cancel your reservation directly from this page.
+                </p>
+              </div>
+              <div class="highlight-item">
+                <h3 class="highlight-title">Group &amp; Private Dining</h3>
+                <p class="highlight-copy">
+                  For parties above 12 guests or private room buyouts, call us directly on
+                  <a href="tel:+2348139468118" class="inline-link tabular-nums">0813 946 8118</a>.
+                </p>
+              </div>
+              <div class="highlight-item" id="attached-dishes-preview" hidden>
+                <h3 class="highlight-title">Dishes Attached to Booking</h3>
+                <p class="highlight-copy" id="attached-dishes-summary"></p>
+              </div>
+            </div>
+
+            <!-- Saved Reservations List -->
+            <div class="saved-bookings" id="saved-bookings-wrap" hidden>
+              <h3 class="saved-bookings-heading">Your Saved Reservations</h3>
+              <div class="saved-bookings-list" id="saved-bookings-list"></div>
+            </div>
+          </div>
+
+          <div class="reservation-panel">
+            <form id="reservation-form" class="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="res-name">Full Name</label>
+                  <input
+                    type="text"
+                    id="res-name"
+                    name="name"
+                    class="input-control"
+                    placeholder="e.g. Chinedu Okafor"
+                    required
+                  />
+                  <span class="field-error" id="err-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="res-phone"
+                    name="phone"
+                    class="input-control"
+                    placeholder="e.g. 0813 946 8118"
+                    required
+                  />
+                  <span class="field-error" id="err-phone" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-date">Date</label>
+                  <input type="date" id="res-date" name="date" class="input-control" required />
+                  <span class="field-error" id="err-date" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-time">Time Slot</label>
+                  <select id="res-time" name="time" class="input-control" required></select>
+                  <span class="field-error" id="err-time" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-guests">Party Size</label>
+                  <select id="res-guests" name="guests" class="input-control" required>
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8 Guests</option>
+                    <option value="10">10 Guests</option>
+                    <option value="12+">12+ Guests (Group Table)</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-seating">Seating Preference</label>
+                  <select id="res-seating" name="seating" class="input-control" required>
+                    <option value="Outdoor Garden Seating">Outdoor Garden Seating</option>
+                    <option value="Thatched Pavilion">Thatched Pavilion</option>
+                    <option value="All-You-Can-Eat Section">All-You-Can-Eat Section</option>
+                    <option value="Private Dining Room">Private Dining Room</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="res-notes">Special Requests or Occasion (Optional)</label>
+                <textarea
+                  id="res-notes"
+                  name="notes"
+                  class="input-control textarea-control"
+                  rows="3"
+                  placeholder="Birthday celebration, dietary notes, or preferred dishes..."
+                ></textarea>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary btn-lg btn-full">Confirm Table Reservation</button>
+              </div>
+            </form>
+
+            <!-- Confirmation State -->
+            <div class="booking-confirmation" id="booking-confirmation" hidden aria-live="polite">
+              <p class="confirmation-kicker">Reservation Confirmed</p>
+              <h3 class="confirmation-title" id="conf-heading">Table Reserved at City Grills</h3>
+              <p class="confirmation-code">
+                Booking Reference: <strong class="tabular-nums" id="conf-code"></strong>
+              </p>
+              <dl class="confirmation-details" id="conf-details"></dl>
+              <div class="confirmation-actions">
+                <button type="button" class="btn btn-secondary" id="new-booking-btn">Make Another Reservation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews Section -->
+      <section class="section section-alt" id="reviews">
+        <div class="container">
+          <div class="reviews-header-grid">
+            <div>
+              <p class="section-kicker">Customer Reviews</p>
+              <h2 class="section-title">What Abuja diners say</h2>
+              <p class="section-lead">
+                Honest feedback from guests who dine with us at Central Park, Wuse. Share your own experience below.
+              </p>
+            </div>
+
+            <div class="rating-summary-card" aria-label="Average guest rating">
+              <div class="rating-score-wrap">
+                <span class="rating-big tabular-nums" id="avg-rating">4.8</span>
+                <span class="rating-out-of">/ 5.0</span>
+              </div>
+              <div class="rating-meta">
+                <div class="stars-display" id="avg-stars" aria-hidden="true"></div>
+                <p class="rating-count tabular-nums" id="review-count-label">Based on 6 verified guest reviews</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-filters" role="tablist" aria-label="Filter reviews by dining experience" id="review-filters">
+            <button type="button" class="filter-tab is-active" data-review-filter="all" role="tab" aria-selected="true">
+              All Reviews
+            </button>
+            <button type="button" class="filter-tab" data-review-filter="Grills & Platters" role="tab" aria-selected="false">
+              Grills &amp; Platters
+            </button>
+            <button type="button" class="filter-tab" data-review-filter="Outdoor Seating" role="tab" aria-selected="false">
+              Outdoor Seating
+            </button>
+            <button type="button" class="filter-tab" data-review-filter="Private Dining" role="tab" aria-selected="false">
+              Private Dining
+            </button>
+          </div>
+
+          <div class="reviews-grid" id="reviews-grid" aria-live="polite"></div>
+
+          <!-- Leave a Review Panel -->
+          <div class="review-compose-panel">
+            <div class="review-compose-copy">
+              <h3 class="compose-title">Dined with us recently?</h3>
+              <p class="compose-desc">
+                Tell fellow Abuja diners about your favorite dish, the outdoor ambiance, or our service team.
+              </p>
+            </div>
+
+            <form id="review-form" class="review-form" novalidate>
+              <div class="review-form-row">
+                <div class="form-field">
+                  <label for="rev-name">Your Name</label>
+                  <input type="text" id="rev-name" class="input-control" placeholder="e.g. Zainab Bello" required />
+                  <span class="field-error" id="err-rev-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="rev-category">Dining Experience</label>
+                  <select id="rev-category" class="input-control">
+                    <option value="Grills & Platters">Grills &amp; Platters</option>
+                    <option value="Outdoor Seating">Outdoor Seating</option>
+                    <option value="Private Dining">Private Dining</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <span class="field-label">Your Rating</span>
+                  <div class="star-picker" id="star-picker" role="radiogroup" aria-label="Select star rating">
+                    <button type="button" class="star-btn is-selected" data-star="1" aria-label="1 star">&#9733;</button>
+                    <button type="button" class="star-btn is-selected" data-star="2" aria-label="2 stars">&#9733;</button>
+                    <button type="button" class="star-btn is-selected" data-star="3" aria-label="3 stars">&#9733;</button>
+                    <button type="button" class="star-btn is-selected" data-star="4" aria-label="4 stars">&#9733;</button>
+                    <button type="button" class="star-btn is-selected" data-star="5" aria-label="5 stars">&#9733;</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="rev-comment">Your Review</label>
+                <textarea
+                  id="rev-comment"
+                  class="input-control textarea-control"
+                  rows="3"
+                  placeholder="Share what you ordered and how the evening felt..."
+                  required
+                ></textarea>
+                <span class="field-error" id="err-rev-comment" role="alert"></span>
+              </div>
+
+              <div class="review-submit-row">
+                <button type="submit" class="btn btn-primary">Publish Review</button>
+                <span class="review-feedback" id="review-feedback" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit, Hours & Location Section -->
+      <section class="section" id="visit">
+        <div class="container visit-grid">
+          <div class="visit-card">
+            <p class="section-kicker">Opening Hours</p>
+            <h2 class="section-title">Open daily in Wuse</h2>
+            <p class="hours-status-text" id="hours-status-text"></p>
+            <ul class="hours-list" id="hours-list">
+              <li class="hours-row" data-day="4">
+                <span class="day-name">Thursday</span>
+                <span class="day-time tabular-nums">12:00 PM &ndash; 11:00 PM</span>
+              </li>
+              <li class="hours-row" data-day="5">
+                <span class="day-name">Friday</span>
+                <span class="day-time tabular-nums">12:00 PM &ndash; 11:00 PM</span>
+              </li>
+              <li class="hours-row" data-day="6">
+                <span class="day-name">Saturday</span>
+                <span class="day-time tabular-nums">12:00 PM &ndash; 11:00 PM</span>
+              </li>
+              <li class="hours-row" data-day="0">
+                <span class="day-name">Sunday</span>
+                <span class="day-time tabular-nums">1:00 PM &ndash; 10:00 PM</span>
+              </li>
+              <li class="hours-row" data-day="1">
+                <span class="day-name">Monday</span>
+                <span class="day-time tabular-nums">1:00 PM &ndash; 11:00 PM</span>
+              </li>
+              <li class="hours-row" data-day="2">
+                <span class="day-name">Tuesday</span>
+                <span class="day-time tabular-nums">12:00 PM &ndash; 11:00 PM</span>
+              </li>
+              <li class="hours-row" data-day="3">
+                <span class="day-name">Wednesday</span>
+                <span class="day-time tabular-nums">12:00 PM &ndash; 11:00 PM</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="visit-card visit-location-card">
+            <p class="section-kicker">Find Us</p>
+            <h2 class="section-title">Central Park, Wuse</h2>
+            <address class="restaurant-address">
+              Central Park, 70 Kur Mohammed Ave,<br />
+              Wuse, Abuja 900103,<br />
+              Federal Capital Territory, Nigeria
+            </address>
+
+            <div class="visit-contact-actions">
+              <a href="tel:+2348139468118" class="btn btn-primary">Call 0813 946 8118</a>
+              <button type="button" class="btn btn-secondary" id="copy-address-btn">Copy Address</button>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Central+Park+70+Kur+Mohammed+Ave+Wuse+Abuja+900103"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+              >
+                Open in Maps
+              </a>
+            </div>
+            <p class="copy-toast" id="copy-toast" aria-live="polite"></p>
+
+            <div class="visit-services-note">
+              <strong>Service Options</strong>
+              <p>All you can eat &middot; Outdoor seating &middot; Private dining room</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-wordmark">City Grills Restaurant</span>
+          <p class="footer-tagline">Where Every Bite Tells A Story &middot; Central Park, Wuse, Abuja</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#menu">Menu</a>
+          <a href="#experience">Dining Spaces</a>
+          <a href="#reservations">Reservations</a>
+          <a href="#reviews">Reviews</a>
+          <a href="tel:+2348139468118" class="tabular-nums">0813 946 8118</a>
+        </nav>
+
+        <p class="footer-legal">
+          &copy; <span id="footer-year">2026</span> City Grills Restaurant, Abuja. All prices exclude 7.5% VAT &amp; 5%
+          Entertainment Tax.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Pre-Order Tasting Tray Drawer -->
+    <aside class="tray-drawer" id="tray-drawer" hidden aria-label="Table pre-order list">
+      <div class="tray-backdrop" id="tray-backdrop"></div>
+      <div class="tray-panel" role="dialog" aria-modal="true" aria-labelledby="tray-title">
+        <div class="tray-header">
+          <h2 id="tray-title">Table Pre-Order List</h2>
+          <button type="button" class="icon-close-btn" id="tray-close-btn" aria-label="Close pre-order list">
+            &times;
+          </button>
+        </div>
+
+        <div class="tray-body" id="tray-items"></div>
+
+        <div class="tray-footer" id="tray-footer">
+          <div class="tray-totals">
+            <div class="tray-line">
+              <span>Subtotal</span>
+              <span class="tabular-nums" id="tray-subtotal">&#8358;0</span>
+            </div>
+            <div class="tray-line tray-line-muted">
+              <span>VAT (7.5%) + Entertainment Tax (5%)</span>
+              <span class="tabular-nums" id="tray-tax">&#8358;0</span>
+            </div>
+            <div class="tray-line tray-line-total">
+              <span>Estimated Total</span>
+              <span class="tabular-nums" id="tray-total">&#8358;0</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary btn-full" id="attach-tray-btn">
+            Attach Dishes to Reservation
+          </button>
+          <button type="button" class="btn btn-ghost btn-full" id="clear-tray-btn">Clear List</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Photo Lightbox Modal -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo preview">
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-content">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo preview">&times;</button>
+        <img src="" alt="" id="lightbox-img" class="lightbox-img" />
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
